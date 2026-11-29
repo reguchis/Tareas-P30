@@ -1,4 +1,10 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.2)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.3)
+
+NOVEDADES 1.4.3
+- Botones pequenos (lapiz y X de las tablas) mas faciles de tocar en celular; se ven igual.
+- Ajustes > Parciales dice cuantos tienen fechas (por ejemplo '1 de 3 con fechas'), como en Asistencia.
+- Ajustes: mismos textos que Asistencia en 'Docente y escuela' y en 'Deslizar entre pestanas'.
+- Limpieza interna (funciones que ya no se usaban). Nada cambia en pantalla.
 
 NOVEDADES 1.4.2
 - Google Drive: 'Recuperar' una copia de los ultimos dias ya muestra que cambiaria y pide confirmacion aunque el permiso de Google haya vencido.
