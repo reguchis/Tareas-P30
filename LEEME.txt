@@ -1,4 +1,7 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.4)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.5)
+
+NOVEDADES 1.4.5
+- manifest: campo id (el mismo que el celular ya usaba); el icono instalado no cambia. Nada cambia en pantalla.
 
 NOVEDADES 1.4.4
 - Un nombre de alumno, grupo, materia, actividad o docente que empiece con =, +, - o @ se guarda sin esos signos (la app avisa). Asi Excel no lo lee como formula al abrir el CSV. La matricula no cambia.
