@@ -3,6 +3,7 @@ TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.6)
 NOVEDADES 1.4.6
 - % de asistencia: si el archivo importado tiene 2 o mas dias habiles de antiguedad (contra hoy, o contra el fin del parcial si ya termino), Calificar lo marca en naranja y pide volver a importarlo. Si el archivo es del fin del parcial o despues, dice 'Cubre todo el parcial'.
 - Reportes: el mismo aviso aparece arriba del reporte del grupo, antes de descargarlo.
+- Actividades: si la fecha de inicio o la final queda fuera del parcial, el formulario lo dice en naranja (no impide guardar).
 - No cambia ningun calculo.
 
 NOVEDADES 1.4.5
