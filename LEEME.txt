@@ -1,4 +1,8 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.3)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.4)
+
+NOVEDADES 1.4.4
+- Un nombre de alumno, grupo, materia, actividad o docente que empiece con =, +, - o @ se guarda sin esos signos (la app avisa). Asi Excel no lo lee como formula al abrir el CSV. La matricula no cambia.
+- Ayuda: borrar los datos de la app borra tambien Asistencia y Ajedrez (antes solo mencionaba Asistencia).
 
 NOVEDADES 1.4.3
 - Botones pequenos (lapiz y X de las tablas) mas faciles de tocar en celular; se ven igual.
