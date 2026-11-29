@@ -1,4 +1,4 @@
-/* build cd584ab7 */
+/* build d791076d */
 /* Tareas y Calificaciones (versión general, Tareas-G): copia sin internet. Vive en el mismo sitio que la app de Asistencia: solo borra SUS copias viejas (tareasg-app-…)
    y, si otra app le borrara la suya, la vuelve a guardar sola la siguiente vez que se abre con internet (heal).
    beta.7: lo que la app pide «sin copia» (revisar si hay versión nueva) va directo a internet. */
