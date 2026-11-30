@@ -5,6 +5,7 @@ NOVEDADES 1.4.6
 - Reportes: el mismo aviso aparece arriba del reporte del grupo, antes de descargarlo.
 - Actividades: si la fecha de inicio o la final queda fuera del parcial, el formulario lo dice en naranja (no impide guardar).
 - Ayuda > Ajustes: nuevo apartado 'Que trae cada columna del archivo para Excel' (Reactivos, Calificacion, CalifX10). El archivo no cambia.
+- Calificar: 'alumnos van en rojo' sale en gris ('debajo de 6 por ahora · falta evaluar X %') mientras el parcial sigue en curso y algun criterio del 100 % aun no tiene calificaciones (con 'Sin calificar: cuenta 0'). Al evaluar todo o terminar el parcial vuelve a rojo.
 - No cambia ningun calculo.
 
 NOVEDADES 1.4.5
