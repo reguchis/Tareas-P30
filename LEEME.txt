@@ -1,4 +1,9 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.7)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.8)
+
+NOVEDADES 1.4.8
+- % de asistencia: con archivos de Asistencia 2.4.0 o posterior se ve la 'Ultima clase registrada' (la ultima clase cerrada que trae el archivo) en Alumnos (debajo de 'Ultima vez'), en Calificar > Asistencia, en la vista previa al importar y en el aviso naranja de % viejo. Asi sabes si hace falta volver a importar. Con archivos anteriores se ve igual que antes.
+- Calificar: en los criterios de una sola actividad (Formulario, Participacion...) los enlaces 'cambiar nombre o fecha · eliminar' cambian por los botones ✎ y ✕, como en los criterios de varias actividades.
+- Sin cambios en calculos, datos ni respaldos.
 
 NOVEDADES 1.4.7
 - En todas las pestanas, el titulo de una seccion abierta se resalta (fondo verde suave, barra y letra verde); las secciones dentro de otra llevan solo barra y letra verde. Al plegarla vuelve a verse normal. Igual que en Asistencia 2.3.9.
