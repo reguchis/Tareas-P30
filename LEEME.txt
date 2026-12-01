@@ -1,4 +1,10 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.9)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.10)
+
+NOVEDADES 1.4.10
+- Calificar: los botones van de menor a mayor: 5, 6, 7, 8, 9, 10, +1/2, NE y borrar. El 10 queda donde cae el pulgar al usar el celular con la mano derecha. Igual en 'Poner a todos', en los de 1, 1/2 y 0 (0, 1/2, 1) y al corregir desde Reportes.
+- Calificar: cada alumno muestra su numero de lista (el mismo de Reportes y de los archivos) junto al nombre.
+- Proteccion al deslizar: si tocas un boton de calificacion justo cuando la lista se esta desplazando (por ejemplo, para frenarla), el toque no cuenta durante medio segundo.
+- Sin cambios en datos, respaldos, calculos ni en el archivo para Excel.
 
 NOVEDADES 1.4.9
 - Calificar: el porcentaje del criterio ('40 %') y el contador ('1 de 10') ya no se parten en dos renglones.
