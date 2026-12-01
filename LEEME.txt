@@ -1,4 +1,11 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.8)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.9)
+
+NOVEDADES 1.4.9
+- Calificar: el porcentaje del criterio ('40 %') y el contador ('1 de 10') ya no se parten en dos renglones.
+- Calificar, en celular: cada actividad muestra su nombre completo y debajo los botones Calificar, lapiz y X.
+- Alumnos > Grupos, en celular: grupo, numero de alumnos y botones arriba; las materias debajo a todo el ancho.
+- Ajustes > Cuidado > Borrar datos: al abrirlo se resalta en rojo.
+- Solo apariencia: sin cambios en datos, respaldos ni calculos. En computadora se ve igual.
 
 NOVEDADES 1.4.8
 - % de asistencia: con archivos de Asistencia 2.4.0 o posterior se ve la 'Ultima clase registrada' (la ultima clase cerrada que trae el archivo) en Alumnos (debajo de 'Ultima vez'), en Calificar > Asistencia, en la vista previa al importar y en el aviso naranja de % viejo. Asi sabes si hace falta volver a importar. Con archivos anteriores se ve igual que antes.
