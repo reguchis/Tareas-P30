@@ -1,4 +1,9 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.12)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.13)
+
+NOVEDADES 1.4.13
+- Exportar para Excel con 'Todos los grupos': el aviso final ahora dice que grupos y materias no van en el archivo por no tener actividades en ese parcial (por ejemplo 'Sin actividades en 3er parcial: 5B · Taller de Robotica'). Antes se saltaban sin decirlo.
+- Incluye los arreglos de la 1.4.12 (botones al deslizar) y 1.4.11 (tocar 10 ya no resalta 5).
+- Sin cambios en datos, respaldos, calculos ni en el archivo para Excel.
 
 NOVEDADES 1.4.12
 - Se arreglo que a veces habia que tocar dos veces un boton de calificacion: la proteccion al deslizar (1.4.10) ignoraba el toque hasta medio segundo despues de que la lista se detenia. Ahora solo ignora el toque si la lista todavia se esta moviendo en ese momento.
