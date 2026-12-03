@@ -1,4 +1,9 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.11)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.12)
+
+NOVEDADES 1.4.12
+- Se arreglo que a veces habia que tocar dos veces un boton de calificacion: la proteccion al deslizar (1.4.10) ignoraba el toque hasta medio segundo despues de que la lista se detenia. Ahora solo ignora el toque si la lista todavia se esta moviendo en ese momento.
+- Incluye el arreglo de la 1.4.11 (tocar 10 ya no resalta 5).
+- Sin cambios en datos, respaldos, calculos ni en el archivo para Excel.
 
 NOVEDADES 1.4.11
 - Calificar: al tocar una calificacion, el boton resaltado ahora es el correcto. En la 1.4.10, al tocar 10 se resaltaba el 5 (y al tocar 9, el 6, etc.), aunque lo guardado si era lo que tocaste. Lo mismo con los botones 1, 1/2 y 0.
