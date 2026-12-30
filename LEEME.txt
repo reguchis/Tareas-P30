@@ -1,4 +1,10 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.4)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.5)
+
+NOVEDADES 1.6.5
+- % de asistencia: al terminar el parcial avisa aunque falte un solo dia de clases, y solo dice Cubre todo el parcial cuando es cierto.
+- La misma matricula en mayusculas o minusculas es el mismo alumno (al agregar, pegar lista, traer alumnos e importar el %).
+- En computadora, los botones de abajo quedan alineados con la pantalla. Mejor contraste en tema claro.
+- Sin cambios en calculos ni en los archivos que se descargan.
 
 NOVEDADES 1.6.4
 - Tema oscuro: el aviso En prueba de Google Drive ya se lee bien.
