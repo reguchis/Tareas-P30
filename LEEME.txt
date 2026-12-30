@@ -1,4 +1,11 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.2)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.3)
+
+NOVEDADES 1.6.3
+- Calificar: todos los criterios aparecen plegados y dicen cuantos alumnos llevas; al abrirlos estan Calificar, editar y eliminar (o Importar).
+- Examen: lapiz para cambiar reactivos y fecha (y aplicarlos a otros grupos) y X para eliminarlo. Al calificar ya no se repiten esos campos.
+- Calificar Examen: el nombre del alumno va a todo el ancho.
+- Parciales, Configuracion y Poner a todos: mejor acomodo en el celular.
+- Sin cambios en datos, calculos ni en el archivo para Excel.
 
 NOVEDADES 1.6.2
 - Ajustes > Parciales dice de que semestre son.
