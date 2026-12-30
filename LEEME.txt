@@ -1,4 +1,8 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.5)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.6)
+
+NOVEDADES 1.6.6
+- Calificar: la marca naranja Cambiada o Quitada se ve solo mientras sigues en la actividad y se quita al salir.
+- Sin cambios en datos, calculos ni en los archivos que se descargan.
 
 NOVEDADES 1.6.5
 - % de asistencia: al terminar el parcial avisa aunque falte un solo dia de clases, y solo dice Cubre todo el parcial cuando es cierto.
