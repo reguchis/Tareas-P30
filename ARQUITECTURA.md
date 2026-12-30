@@ -1,12 +1,12 @@
 # Tareas y Calificaciones · versión general (Tareas-G) — arquitectura y modelo de datos
 
-Versión 1.0.0-beta.18 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30).
+Versión 1.6.0 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
 
 ## Arquitectura
 - PWA en un solo `index.html` (HTML, CSS y JavaScript sin frameworks), más `sw.js`, `manifest.webmanifest`, `version.json`, `LEEME.txt` e íconos.
 - Funciona sin internet. El `sw.js` guarda su copia en cachés `tareasg-app-…`, borra solo las suyas y se repara solo (`heal`). Usa la misma estrategia de actualización que Tareas y Asistencia: `version.json` + `pubListo` + `doUpd` con reintentos.
 - Se reutilizaron **sin cambios** los módulos de Tareas beta.45: deslizar entre pestañas (el gesto sigue al dedo), Subir/Bajar, Guardar en el celular o Compartir (`sOut`), reconexión a la base (`dbRe`), tema, encabezado con reloj, tarjetas plegables, vuelta al mismo lugar al cambiar de pestaña, manual con índice y buscador, respaldo con Deshacer, Protección de mis datos, calificar desde el reporte, ficha del alumno y el dibujo de PDF e imagen.
-- Identidad propia en el mismo sitio que Asistencia y Tareas-P30: IndexedDB `tareasg`, `localStorage` con prefijo `tareasg.` y manifiesto sin `id` (desde la 1.2.2): Chrome la reconoce por su dirección, `reguchis.github.io/Tareas-P30/`.
+- Identidad propia en el mismo sitio que Asistencia y Tareas-P30: IndexedDB `tareasg`, `localStorage` con prefijo `tareasg.` y manifiesto con `"id":"./"` (desde la 1.4.5), que equivale a su dirección, `reguchis.github.io/Tareas-P30/`.
 
 ## Modelo de datos (IndexedDB `tareasg`, versión 1)
 | Almacén | Campos | Para qué |
@@ -18,7 +18,7 @@ Versión 1.0.0-beta.18 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30).
 | `grades` | id = actividad\|alumno, aid, stid, val, u | Número, `NE`, `NP` o `''` (sin calificar) |
 | `asis` | id, gid, subject, pid, mat, pct, a, r, p, f, cl, del, al, gen, u | % de asistencia importado (dato derivado, no se edita) |
 | `tpls` | id, name, crit[], rd, sc, u | Plantillas de evaluación |
-| `kv` | k, v | `cfg` (docente, escuela, parciales, redondeos) y marcas `md|…` |
+| `kv` | k, v | `cfg` (docente, escuela, parciales, redondeos, semestre), `hist` (historial de semestres) y marcas `md\|…` |
 
 **Criterio** (`crit[]`): `{id, name, w (%), t, max, xc, x}`. Con `x` = 1 es de **puntos extra**: no cuenta en el 100 % y su parte se suma encima. Los tipos de `t` son:
 - `p`: botones 10 a 5, NE y +½
@@ -58,6 +58,18 @@ El `id` del criterio sale de su nombre (`c-tareas`), así que coincide entre apa
 - Tres reglas de fábrica: redondeo con 5.5 que sube a 6, «sin calificar no cuenta» y «en rojo menos de 6».
 - El Excel genérico es un `.xlsx` armado en la propia app (zip sin compresión, sin librerías ni macros), con una hoja por grupo y materia.
 - La exportación especial al libro del autor está detrás de una clave (huella FNV-1a, la misma de Asistencia). Se guarda solo en el aparato (`tareasg.xls`) y no viaja en respaldos ni en Mis dispositivos.
+
+## Cargo en el grupo, 1.6.0
+- `students.cg` (opcional): JEFA, JEFE, SUBJEFA o SUBJEFE. Se elige en Asistencia; `impPlan` y `snPlan` lo copian. Solo se muestra (`cgH`): no entra en cálculos ni archivos.
+
+## Sincronización (Google Drive y Mis dispositivos), 1.5.1
+- `mdPlan` combina dato por dato: gana la `u` más alta. `md|x|almacén|id` = borrado. Las calificaciones no llevan marca: se borran con `val:''`.
+- `cfg.sn={a,de,t,g,n}` (1.5.0, «Semestre nuevo»): lo que cuelgue de los grupos `g` no regresa.
+- Lo restaurado o deshecho que cambia algo del aparato lleva `u` nueva (`rs2`, `undoOps`). Lo que aquí no existía conserva su `u`. Deshacer borra en los demás solo lo que salió de este aparato, nunca lo recibido.
+- `md|undo` = copia para deshacer. Lo que llega de Drive no la reemplaza durante 7 días si es de una acción del docente; se anota en ella (`undoPasa`, `rx`).
+- Historial: `hist={S:[…],X:{semestre:hora en que se quitó}}`; `S.u` = regresó con un respaldo.
+- Redondeos y semáforo: `cfg.rd`, `cfg.rdF`, `cfg.sem` con su fecha `cfg.regU`; viajan en `reg`.
+- `mdBulk(ops,1)` = escribe la app: no marca «pendiente de subir» y no pisa un dato más nuevo. `HTB` detiene Drive mientras `hiTmp` usa la base temporal.
 
 ## Cambios de la beta.18
 - Botones con el mismo acomodo que el resto de la app: en la hoja CE, «Guardar porcentajes» (principal) e «Importar de mi libro» a todo el ancho, y «Copiar a los demás parciales» / «Volver a los del libro v34» en dos columnas iguales (`.row`); vista previa de la importación «Cancelar | Aplicar» en dos columnas; «Igualar a mi libro» a todo el ancho.

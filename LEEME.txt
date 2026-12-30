@@ -1,4 +1,23 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.15)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.0)
+
+NOVEDADES 1.6.0
+- Cargo en el grupo (Jefa, Jefe, Subjefa o Subjefe): se elige en Asistencia y llega al traer alumnos. Sale como etiqueta junto a la matricula en Calificar y en la lista de alumnos.
+- Sin cambios en reportes, calculos ni en el archivo para Excel.
+
+NOVEDADES 1.5.1
+- Restaurar un respaldo y 'Deshacer' ya no se revierten al sincronizar con el otro aparato.
+- La copia para deshacer una restauracion se conserva aunque lleguen cambios de Google Drive.
+- Una calificacion puesta mientras se sincroniza tambien se sube.
+- Un semestre quitado del historial ya no regresa desde el otro aparato (los dos deben tener la 1.5.1).
+- 'Aplicar a otros grupos y parciales' no cambia un criterio con actividades que alla se califica de otra forma, y lo avisa.
+- Los redondeos y el semaforo (Ajustes > Parciales) pasan a tus otros aparatos y van en el respaldo; la regla 'menor de 6 queda en 5' tambien se copia en plantillas y al aplicar a otros grupos.
+- Sin cambios en pantallas, calculos ni en el archivo para Excel.
+
+NOVEDADES 1.5.0
+- Semestre nuevo (Ajustes): guarda historial, plantillas y respaldo; trae de Asistencia, en el mismo aparato, los grupos, alumnos, materias y fechas de parciales; y borra las calificaciones del semestre que termino. Nada se borra hasta confirmar.
+- Alumnos: 'Traer de Asistencia en este aparato', sin usar un archivo.
+- Historial: un semestre ya no sale dos veces cuando dos aparatos lo guardan.
+- Sin cambios en calculos ni en el archivo para Excel.
 
 NOVEDADES 1.4.15
 - Reportes: el mismo acomodo que en Asistencia: Grupo y Materia en un renglon, y los parciales y 'Final' en botones.
