@@ -1,4 +1,9 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.3)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.4)
+
+NOVEDADES 1.6.4
+- Tema oscuro: el aviso En prueba de Google Drive ya se lee bien.
+- Textos largos de Calificar, Alumnos y Ajustes: frase corta y el resto en el signo ?.
+- Sin cambios en datos, calculos ni en los archivos que se descargan.
 
 NOVEDADES 1.6.3
 - Calificar: todos los criterios aparecen plegados y dicen cuantos alumnos llevas; al abrirlos estan Calificar, editar y eliminar (o Importar).
