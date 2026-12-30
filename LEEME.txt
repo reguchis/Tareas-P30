@@ -1,4 +1,14 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.0)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.2)
+
+NOVEDADES 1.6.2
+- Ajustes > Parciales dice de que semestre son.
+- El respaldo lleva el nombre del semestre que tienes abierto, aunque el calendario ya diga otro.
+- Semestre nuevo: al terminar recuerda revisar los porcentajes de la hoja CE.
+- Sin cambios en datos, calculos ni en el archivo para Excel.
+
+NOVEDADES 1.6.1
+- Semestre nuevo (Ajustes): despues del cierre, el titulo dice 'ya estas en el 2027 B', igual que en Asistencia. La Ayuda ya menciona 'Semestre nuevo' en la seccion Cuidado.
+- Sin cambios en datos, calculos ni en el archivo para Excel.
 
 NOVEDADES 1.6.0
 - Cargo en el grupo (Jefa, Jefe, Subjefa o Subjefe): se elige en Asistencia y llega al traer alumnos. Sale como etiqueta junto a la matricula en Calificar y en la lista de alumnos.
