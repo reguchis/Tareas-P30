@@ -1,4 +1,17 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.13)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.4.15)
+
+NOVEDADES 1.4.15
+- Reportes: el mismo acomodo que en Asistencia: Grupo y Materia en un renglon, y los parciales y 'Final' en botones.
+- Tema oscuro: el icono del calendario ya se ve (antes salia negro).
+- Sin cambios en datos, respaldos, calculos ni en los archivos que se exportan.
+
+NOVEDADES 1.4.14
+- Pantallas menos cargadas, con las mismas funciones:
+  Calificar: grupo, materia y parcial en una franja; la Evaluacion va plegada (se abre sola si no suma 100 %) con los criterios en una lista alineada. 'Editar' y 'Copiar actividades' estan dentro.
+  Editar evaluacion: un renglon por criterio; sus opciones se abren al tocarlo. El total se queda a la vista abajo.
+  Reportes y Analisis: las descargas y 'Cerrar' aparecen al generar.
+- Textos de ayuda cortos, con un boton '?' para leer el resto.
+- Sin cambios en datos, respaldos, calculos ni en el archivo para Excel.
 
 NOVEDADES 1.4.13
 - Exportar para Excel con 'Todos los grupos': el aviso final ahora dice que grupos y materias no van en el archivo por no tener actividades en ese parcial (por ejemplo 'Sin actividades en 3er parcial: 5B · Taller de Robotica'). Antes se saltaban sin decirlo.
