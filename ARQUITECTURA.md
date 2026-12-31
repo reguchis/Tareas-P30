@@ -1,6 +1,6 @@
 # Tareas y Calificaciones · versión general (Tareas-G) — arquitectura y modelo de datos
 
-Versión 1.6.6 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
+Versión 1.6.8 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
 
 ## Arquitectura
 - PWA en un solo `index.html` (HTML, CSS y JavaScript sin frameworks), más `sw.js`, `manifest.webmanifest`, `version.json`, `LEEME.txt` e íconos.
@@ -43,7 +43,7 @@ El `id` del criterio sale de su nombre (`c-tareas`), así que coincide entre apa
 - Cambiar la evaluación de un parcial no toca las de otros parciales ni de otros grupos.
 
 ## Integración con Asistencia (un solo sentido)
-1. **Alumnos**: «Traer alumnos de Asistencia» lee su respaldo completo, como Tareas-P30. Liga por nombre de grupo y matrícula. Los grupos agregados a mano que no vienen en el archivo no se tocan.
+1. **Alumnos**: «Traer alumnos de Asistencia» › «Desde archivo» lee su respaldo completo («Desde este aparato», lo mismo sin archivo), como Tareas-P30. Liga por nombre de grupo y matrícula. Los grupos agregados a mano que no vienen en el archivo no se tocan.
 2. **% de asistencia**: Asistencia 2.0.80 tiene, en Reportes, el botón «Compartir % de asistencia con Tareas». Genera `asistencia-pct_….json`:
    ```json
    {"tipo":"asistencia-porcentaje","formato":1,"del":"aaaa-mm-dd","al":"aaaa-mm-dd","periodo":"Parcial 1",

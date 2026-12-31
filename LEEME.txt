@@ -1,4 +1,16 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.6)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.8)
+
+NOVEDADES 1.6.8
+- Nombres mas claros: Pasar mis datos a otro dispositivo (antes Mis dispositivos), un solo + Criterio (antes + Criterio y + Extracurriculares): al abrirlo eliges 5 a 10 o 1, 1/2 y 0. Ahi mismo eliges si cuenta en el 100 % o como puntos extra (ya no hay boton + Puntos extra). El maximo de actividades ya tiene su titulo. El boton de la lista ahora dice Pegar lista de alumnos.
+- Con el libro de Excel encendido: cada criterio avisa si no llega al libro o si alla cuenta distinto, y dice cuantos lugares hay. Con el interruptor apagado, el manual ya no habla del libro. En toda la app se dice dispositivo.
+- Manual de uso en el mismo orden de la pantalla.
+- Botones alineados y textos del signo ? revisados. Los campos de numero ya no muestran flechas y solo cambian al escribir.
+- Al calificar con 1/2 ya no se ilumina tambien el 0 (lo guardado estaba bien).
+- Sin cambios en datos, calculos ni en los archivos que se descargan.
+
+NOVEDADES 1.6.7
+- Alumnos: titulo Traer alumnos de Asistencia con dos botones, Desde archivo y Desde este aparato (antes Traer alumnos de Asistencia y Traer de Asistencia en este aparato). Hacen lo mismo que antes.
+- Sin cambios en datos, calculos ni en los archivos que se descargan.
 
 NOVEDADES 1.6.6
 - Calificar: la marca naranja Cambiada o Quitada se ve solo mientras sigues en la actividad y se quita al salir.
