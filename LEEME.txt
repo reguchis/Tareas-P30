@@ -1,4 +1,7 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.8)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.9)
+
+NOVEDADES 1.6.9
+- Mas espacio entre botones, campos y textos que quedaban pegados. No cambia nada mas.
 
 NOVEDADES 1.6.8
 - Nombres mas claros: Pasar mis datos a otro dispositivo (antes Mis dispositivos), un solo + Criterio (antes + Criterio y + Extracurriculares): al abrirlo eliges 5 a 10 o 1, 1/2 y 0. Ahi mismo eliges si cuenta en el 100 % o como puntos extra (ya no hay boton + Puntos extra). El maximo de actividades ya tiene su titulo. El boton de la lista ahora dice Pegar lista de alumnos.
