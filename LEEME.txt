@@ -1,4 +1,8 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.11)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.12)
+
+NOVEDADES 1.6.12
+- Alumnos > Grupos: tabla con columnas Grupo, Alumnos y Materia. La materia se quita desde el lapiz del grupo.
+- Editar grupo: "Nombre del otro plantel" solo aparece si eliges otro plantel.
 
 NOVEDADES 1.6.11
 - Alumnos y Grupos, ya abiertos, se ven como en Asistencia: boton X para dar de baja (conserva calificaciones), campo para agregar un grupo y encabezados.
