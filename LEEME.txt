@@ -1,4 +1,13 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.9)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.11)
+
+NOVEDADES 1.6.11
+- Alumnos y Grupos, ya abiertos, se ven como en Asistencia: boton X para dar de baja (conserva calificaciones), campo para agregar un grupo y encabezados.
+
+NOVEDADES 1.6.10
+- Alumnos: mismo acomodo que Asistencia (grupo y buscador arriba), % de asistencia resaltado y Traer alumnos plegado.
+- % de asistencia: nuevo boton Desde este dispositivo, que lee Asistencia sin archivo.
+- Avisa si vas a importar un % mas antiguo que el que ya tienes.
+- Manual: se imprime con fondo blanco y el tema resaltado se lee bien en oscuro.
 
 NOVEDADES 1.6.9
 - Mas espacio entre botones, campos y textos que quedaban pegados. No cambia nada mas.

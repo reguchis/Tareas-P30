@@ -1,6 +1,6 @@
 # Tareas y Calificaciones · versión general (Tareas-G) — arquitectura y modelo de datos
 
-Versión 1.6.9 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
+Versión 1.6.11 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
 
 ## Arquitectura
 - PWA en un solo `index.html` (HTML, CSS y JavaScript sin frameworks), más `sw.js`, `manifest.webmanifest`, `version.json`, `LEEME.txt` e íconos.
@@ -44,7 +44,7 @@ El `id` del criterio sale de su nombre (`c-tareas`), así que coincide entre apa
 
 ## Integración con Asistencia (un solo sentido)
 1. **Alumnos**: «Traer alumnos de Asistencia» › «Desde archivo» lee su respaldo completo («Desde este aparato», lo mismo sin archivo), como Tareas-P30. Liga por nombre de grupo y matrícula. Los grupos agregados a mano que no vienen en el archivo no se tocan.
-2. **% de asistencia**: Asistencia 2.0.80 tiene, en Reportes, el botón «Compartir % de asistencia con Tareas». Genera `asistencia-pct_….json`:
+2. **% de asistencia**: (desde la 1.6.10 también «Desde este dispositivo»: `snAsis(1)` lee `groups`, `students`, `classes`, `sessions`, `records` y `kv` de la base `asis`, solo lectura, y `pcArma` repite las cuentas de `expPct`; si cambia una, cambiar la otra.) Asistencia 2.0.80 tiene, en Reportes, el botón «Compartir % de asistencia con Tareas». Genera `asistencia-pct_….json`:
    ```json
    {"tipo":"asistencia-porcentaje","formato":1,"del":"aaaa-mm-dd","al":"aaaa-mm-dd","periodo":"Parcial 1",
     "bloques":[{"grupo":"1A","materia":"…","clases":N,
