@@ -1,4 +1,13 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.12)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.13)
+
+NOVEDADES 1.6.13
+- Criterios: nueva forma de calificar "0 a 10". "5 a 10" sigue igual.
+- Reporte: encabezado por renglones y "Que significa cada columna". Analisis: resumen en puntos, "Por que reprobaron" y cada grupo se abre al tocarlo.
+- Menus en el orden en que se usan: Calificar, Alumnos y Ajustes. El grupo tambien se elige en la lista de alumnos.
+- La opcion abierta queda en un recuadro del color de la app, para ver donde termina.
+- Aviso claro si "Desde este dispositivo" no encuentra la app de Asistencia.
+- Al imprimir con el navegador, el Reporte y el Analisis salen completos.
+- No cambia ningun dato, ninguna cuenta ni el archivo para Excel.
 
 NOVEDADES 1.6.12
 - Alumnos > Grupos: tabla con columnas Grupo, Alumnos y Materia. La materia se quita desde el lapiz del grupo.

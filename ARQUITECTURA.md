@@ -1,6 +1,6 @@
 # Tareas y Calificaciones · versión general (Tareas-G) — arquitectura y modelo de datos
 
-Versión 1.6.12 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
+Versión 1.6.13 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
 
 ## Arquitectura
 - PWA en un solo `index.html` (HTML, CSS y JavaScript sin frameworks), más `sw.js`, `manifest.webmanifest`, `version.json`, `LEEME.txt` e íconos.
@@ -20,7 +20,7 @@ Versión 1.6.12 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de
 | `tpls` | id, name, crit[], rd, sc, u | Plantillas de evaluación |
 | `kv` | k, v | `cfg` (docente, escuela, parciales, redondeos, semestre), `hist` (historial de semestres) y marcas `md\|…` |
 
-**Criterio** (`crit[]`): `{id, name, w (%), t, max, xc, x}`. Con `x` = 1 es de **puntos extra**: no cuenta en el 100 % y su parte se suma encima. Los tipos de `t` son:
+**Criterio** (`crit[]`): `{id, name, w (%), t, max, xc, x, e0}`. Con `e0` = 1 (solo `t` = `p`, desde la 1.6.13) los botones van de 0 a 10; el valor guardado y las cuentas son iguales. Con `x` = 1 es de **puntos extra**: no cuenta en el 100 % y su parte se suma encima. Los tipos de `t` son:
 - `p`: botones 10 a 5, NE y +½
 - `c`: botones 1, ½ y 0
 - `e`: examen (aciertos y NP)
