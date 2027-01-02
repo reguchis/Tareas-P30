@@ -1,4 +1,10 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.7.2)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.7.3)
+
+NOVEDADES 1.7.3
+- Analisis: el boton Indice de cada parte va a la derecha y en el color de la app; cuando el promedio no cambia dice (igual).
+- Informe para entregar: si hay empate en el promedio mas alto, nombra a todos los grupos.
+- Excel del Final con las notas completas; Historial y Por que reprobaron se imprimen en una hoja de ancho; PDF sin porcentajes cortados.
+- Textos y botones corregidos. No cambia ningun dato, ninguna cuenta ni el archivo para Excel.
 
 NOVEDADES 1.7.2
 - La opcion abierta lleva el marco tambien en Editar evaluacion, Que significa cada columna, Actividades registradas, Historial de porcentajes, Porcentajes de mi hoja CE, Registro de errores y el icono anterior.
