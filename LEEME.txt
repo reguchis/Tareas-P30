@@ -1,4 +1,8 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.13)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.14)
+
+NOVEDADES 1.6.14
+- La opcion abierta lleva un marco del color de la app con un ligero resplandor hacia adentro, sin fondo, y la letra se lee mas clara.
+- No cambia ningun dato.
 
 NOVEDADES 1.6.13
 - Criterios: nueva forma de calificar "0 a 10". "5 a 10" sigue igual.
