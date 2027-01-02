@@ -1,12 +1,13 @@
 # Tareas y Calificaciones · versión general (Tareas-G) — arquitectura y modelo de datos
 
-Versión 1.6.14 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
+Versión 1.7.2 · hecha sobre Tareas 1.0.0-beta.45 (Tareas-P30). Los cambios de cada versión están en `LEEME.txt`; aquí, lo que importa para los datos y la sincronización.
 
 ## Arquitectura
 - PWA en un solo `index.html` (HTML, CSS y JavaScript sin frameworks), más `sw.js`, `manifest.webmanifest`, `version.json`, `LEEME.txt` e íconos.
 - Funciona sin internet. El `sw.js` guarda su copia en cachés `tareasg-app-…`, borra solo las suyas y se repara solo (`heal`). Usa la misma estrategia de actualización que Tareas y Asistencia: `version.json` + `pubListo` + `doUpd` con reintentos.
 - Se reutilizaron **sin cambios** los módulos de Tareas beta.45: deslizar entre pestañas (el gesto sigue al dedo), Subir/Bajar, Guardar en el celular o Compartir (`sOut`), reconexión a la base (`dbRe`), tema, encabezado con reloj, tarjetas plegables, vuelta al mismo lugar al cambiar de pestaña, manual con índice y buscador, respaldo con Deshacer, Protección de mis datos, calificar desde el reporte, ficha del alumno y el dibujo de PDF e imagen.
 - Identidad propia en el mismo sitio que Asistencia y Tareas-P30: IndexedDB `tareasg`, `localStorage` con prefijo `tareasg.` y manifiesto con `"id":"./"` (desde la 1.4.5), que equivale a su dirección, `reguchis.github.io/Tareas-P30/`.
+- Informe de resultados (1.7.0): `irDat` y `irSec` lo arman a partir de `AND` (el Análisis ya generado); pantalla, texto y PDF salen de las mismas secciones. No guarda nada en la base; lo escrito en Propuestas y Observaciones queda en `localStorage` (`tareasg.irt`, 1.7.1), solo en ese dispositivo.
 
 ## Modelo de datos (IndexedDB `tareasg`, versión 1)
 | Almacén | Campos | Para qué |

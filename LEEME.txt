@@ -1,4 +1,21 @@
-TAREAS Y CALIFICACIONES - paquete PWA (version 1.6.14)
+TAREAS Y CALIFICACIONES - paquete PWA (version 1.7.2)
+
+NOVEDADES 1.7.2
+- La opcion abierta lleva el marco tambien en Editar evaluacion, Que significa cada columna, Actividades registradas, Historial de porcentajes, Porcentajes de mi hoja CE, Registro de errores y el icono anterior.
+- El boton Indice del manual lleva el color de la app para que se note sobre el texto.
+- Manual de uso puesto al dia: Informe para entregar (donde esta, PDF, Copiar texto, avisos), con acceso directo en Que quieres hacer, y nombres actuales de los archivos.
+- No cambia ningun dato ni ninguna cuenta.
+
+NOVEDADES 1.7.1
+- Informe para entregar: lo que escribes en Propuestas y Observaciones se guarda en el dispositivo, por semestre, parcial y grupo, aunque cierres la app. Boton para volver a las propuestas de la app.
+- No cambia ningun dato, ninguna cuenta ni el archivo para Excel.
+
+NOVEDADES 1.7.0
+- Analisis: boton "Informe para entregar", un informe de una o dos hojas para direccion, sin nombres de alumnos: aprobados y reprobados con su porcentaje, promedio, asistencia, logros, dificultades, en que fallaron los reprobados, propuestas y observaciones. PDF o texto para copiar.
+- Ficha del alumno: lo que falto por entregar y en que bajo puntos salen en lista, una actividad por renglon con su nombre completo.
+- Corregido: con un parcial anterior sin calificar, la ficha pedia calificacion "en Parcial 1".
+- Los titulos de las columnas de todas las tablas van centrados.
+- No cambia ningun dato, ninguna cuenta ni el archivo para Excel.
 
 NOVEDADES 1.6.14
 - La opcion abierta lleva un marco del color de la app con un ligero resplandor hacia adentro, sin fondo, y la letra se lee mas clara.
